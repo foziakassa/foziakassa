@@ -2,7 +2,7 @@
 
 A passionate Software Engineer focused on building modern, responsive, and user-friendly digital products.
 
-I enjoy turning ideas into practical solutions using React, Next.js, TypeScript, JavaScript, Flutter, and Node.js.
+I enjoy turning ideas into practical solutions using React, Next.js, TypeScript, JavaScript, Flutter, and Node.js .
 
 ## About Me
 
