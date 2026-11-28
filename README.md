@@ -21,7 +21,7 @@ I enjoy turning ideas into practical solutions using React, Next.js, TypeScript,
 - HTML5
 - CSS3
 - Tailwind CSS
-- Ant Design
+
 
 ### Backend
 - Node.js
