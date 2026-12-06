@@ -28,6 +28,7 @@ I enjoy turning ideas into practical solutions using React, Next.js, TypeScript,
 - Express
 - REST APIs
 - Firebase
+- Supabase
 
 ### Mobile
 - Flutter
