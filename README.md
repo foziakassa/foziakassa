@@ -42,7 +42,7 @@ I enjoy turning ideas into practical solutions using React, Next.js, TypeScript,
 
 ## Featured Projects
 
-- [LIWEDOC](https://github.com/foziakassa/LIWEDOC) — Web platform project focused on service and product experiences.
+- [LIWEDOC](https://github.com/foziakassa/LIWEDOC) — Web platform project focused on service and product experiences. 
 - [lwie-platform](https://github.com/foziakassa/lwie-platform) — Modern platform built with TypeScript and scalable frontend patterns.
 - [Portio](https://github.com/foziakassa/Portio) — Portfolio-style project focused on modern UI and presentation.
 - [food-delivery](https://github.com/foziakassa/food-delivery) — Food delivery app concept built with React.
