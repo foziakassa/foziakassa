@@ -14,7 +14,7 @@ I enjoy turning ideas into practical solutions using React, Next.js, TypeScript,
 ## Tech Stack
 
 ### Frontend
-- React
+- React 
 - Next.js
 - TypeScript
 - JavaScript
